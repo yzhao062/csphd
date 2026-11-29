@@ -1,12 +1,12 @@
 {
-  "synced": "2026-11-28",
+  "synced": "2026-11-29",
   "source": "https://tinyurl.com/2026phd",
-  "count": 604,
+  "count": 605,
   "shortterm": 95,
-  "longterm": 509,
+  "longterm": 510,
   "tab_counts": {
     "387325261": 95,
-    "0": 509
+    "0": 510
   },
   "openings": [
     {
@@ -2374,7 +2374,7 @@
       "university": "Clemson University",
       "faculty": "Yongkai Wu",
       "interests": "Responsible and Trustworthy AI, Causal Inference, AI for Science",
-      "term": "26 Fall/Spring",
+      "term": "27 Fall/Spring",
       "deadline": "",
       "homepage": "https://www.yongkaiwu.com/",
       "positions": "2 Ph.D students with full RA support",
@@ -2387,7 +2387,7 @@
         "RA"
       ],
       "firstSeen": "2026-06-30",
-      "lastChanged": "2026-06-30"
+      "lastChanged": "2026-11-29"
     },
     {
       "university": "Clemson University",
@@ -7686,7 +7686,7 @@
     {
       "university": "University of Central Florida",
       "faculty": "Fan Yao",
-      "interests": "Computer Architecture, AI Hardware Security, Privacy-preserving and Trusted AI Systems, Microarchitecture Security, Hardware Security",
+      "interests": "AI Systems,",
       "term": "",
       "deadline": "",
       "homepage": "",
@@ -7697,7 +7697,7 @@
       "category": "长期",
       "types": [],
       "firstSeen": "2026-06-30",
-      "lastChanged": "2026-06-30"
+      "lastChanged": "2026-11-29"
     },
     {
       "university": "University of Central Florida",
@@ -11306,6 +11306,25 @@
       ],
       "firstSeen": "2026-11-19",
       "lastChanged": "2026-11-19"
+    },
+    {
+      "university": "Wayne State University",
+      "faculty": "Shihui Song",
+      "interests": "AI Systems, AI Accelerator, High-Performance Computing, Data Compression, Compilers",
+      "term": "2027 Fall",
+      "deadline": "",
+      "homepage": "https://songshsongsh.github.io/",
+      "positions": "2 PhD with RA/TA",
+      "requirements": "TOEFL/IELTS/Duolingo, no GRE requirement",
+      "contact": "shihui-song@uiowa.edu",
+      "materials": "CV, Transcript, Research Interest",
+      "category": "长期",
+      "types": [
+        "PhD",
+        "RA"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastChanged": "2026-11-29"
     }
   ]
 }

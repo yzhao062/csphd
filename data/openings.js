@@ -1,12 +1,12 @@
 window.OPENINGS = {
-  "synced": "2026-11-30",
+  "synced": "2026-12-02",
   "source": "https://tinyurl.com/2026phd",
-  "count": 605,
+  "count": 606,
   "shortterm": 95,
-  "longterm": 510,
+  "longterm": 511,
   "tab_counts": {
     "387325261": 95,
-    "0": 510
+    "0": 511
   },
   "openings": [
     {
@@ -11325,6 +11325,25 @@ window.OPENINGS = {
       ],
       "firstSeen": "2026-11-29",
       "lastChanged": "2026-11-29"
+    },
+    {
+      "university": "University of Central Florida",
+      "faculty": "Xueqiang Wang",
+      "interests": "Cybersecurity, Privacy, Software Supply Chain Security, Agentic Software Systems",
+      "term": "2027 Fall",
+      "deadline": "",
+      "homepage": "https://xw48.github.io/",
+      "positions": "1-2 PhD with RA/TA",
+      "requirements": "TOEFL/IELTS/Duolingo, no GRE requirement",
+      "contact": "xueqiang.wang@ucf.edu",
+      "materials": "CV, Transcript, Research Interest",
+      "category": "长期",
+      "types": [
+        "PhD",
+        "RA"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastChanged": "2026-12-02"
     }
   ]
 };

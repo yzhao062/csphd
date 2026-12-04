@@ -1,12 +1,12 @@
 window.OPENINGS = {
-  "synced": "2026-12-03",
+  "synced": "2026-12-04",
   "source": "https://tinyurl.com/2026phd",
-  "count": 606,
+  "count": 607,
   "shortterm": 95,
-  "longterm": 511,
+  "longterm": 512,
   "tab_counts": {
     "387325261": 95,
-    "0": 511
+    "0": 512
   },
   "openings": [
     {
@@ -11344,6 +11344,25 @@ window.OPENINGS = {
       ],
       "firstSeen": "2026-12-02",
       "lastChanged": "2026-12-02"
+    },
+    {
+      "university": "City University of Hong Kong",
+      "faculty": "Bo Zhao",
+      "interests": "Geometric machine learning, weight space learning, optimization, LLMs",
+      "term": "2027 Fall",
+      "deadline": "",
+      "homepage": "https://b-zhao.github.io/",
+      "positions": "2 PhD, RA, visiting student",
+      "requirements": "",
+      "contact": "Email",
+      "materials": "CV, Transcript, Research Interest",
+      "category": "长期",
+      "types": [
+        "PhD",
+        "RA"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastChanged": "2026-12-04"
     }
   ]
 };

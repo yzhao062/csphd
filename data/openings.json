@@ -1,12 +1,12 @@
 {
-  "synced": "2026-12-07",
+  "synced": "2026-12-08",
   "source": "https://tinyurl.com/2026phd",
-  "count": 607,
+  "count": 608,
   "shortterm": 95,
-  "longterm": 512,
+  "longterm": 513,
   "tab_counts": {
     "387325261": 95,
-    "0": 512
+    "0": 513
   },
   "openings": [
     {
@@ -3015,6 +3015,25 @@
       ],
       "firstSeen": "2026-06-30",
       "lastChanged": "2026-06-30"
+    },
+    {
+      "university": "Florida State University",
+      "faculty": "Xin Liu",
+      "interests": "Mobile Networks + AI, Edge AI, Wireless Sensing/ISAC, Backscatter & Low-power IoT, Embedded Systems, Wireless Security",
+      "term": "2027 Fall (apply by end of April 2027, earlier is better); 2028 Spring/Fall",
+      "deadline": "",
+      "homepage": "https://xinliulab.github.io/",
+      "positions": "Multiple PhDs with RA/TA",
+      "requirements": "Hands-on hardware/embedded or networking experience; TOEFL 80 / IELTS 6.5; GRE (waiver possible)",
+      "contact": "Email (xliu15 at fsu dot edu)",
+      "materials": "CV, Transcript, a short note on a system or hardware you built",
+      "category": "长期",
+      "types": [
+        "PhD",
+        "RA"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastChanged": "2026-12-08"
     },
     {
       "university": "George Mason University",

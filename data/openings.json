@@ -1,12 +1,12 @@
 {
-  "synced": "2026-12-15",
+  "synced": "2026-12-16",
   "source": "https://tinyurl.com/2026phd",
-  "count": 608,
+  "count": 609,
   "shortterm": 95,
-  "longterm": 513,
+  "longterm": 514,
   "tab_counts": {
     "387325261": 95,
-    "0": 513
+    "0": 514
   },
   "openings": [
     {
@@ -5963,6 +5963,25 @@
       ],
       "firstSeen": "2026-06-30",
       "lastChanged": "2026-07-19"
+    },
+    {
+      "university": "Rutgers University",
+      "faculty": "Bo Yuan",
+      "interests": "Efficient AI Inference and Training Algorithm and System",
+      "term": "Fall 2027",
+      "deadline": "",
+      "homepage": "https://sites.google.com/site/boyuaneecs",
+      "positions": "2 PhDs with RA/TA",
+      "requirements": "TOEFL or IELTS, no GRE",
+      "contact": "bo.yuan@soe.rutgers.edu",
+      "materials": "CV, Transcript",
+      "category": "长期",
+      "types": [
+        "PhD",
+        "RA"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastChanged": "2026-12-16"
     },
     {
       "university": "Saint Louis University",

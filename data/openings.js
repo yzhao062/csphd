@@ -1,5 +1,5 @@
 window.OPENINGS = {
-  "synced": "2026-12-16",
+  "synced": "2026-12-17",
   "source": "https://tinyurl.com/2026phd",
   "count": 609,
   "shortterm": 95,
